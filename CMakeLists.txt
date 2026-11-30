@@ -23,6 +23,10 @@ target_sources(FootyLibrary
       include/league.hpp
 )
 
+# Test executable
+add_executable(FootyTest tests/main.cpp)
+target_link_libraries(FootyTest PRIVATE FootyLibrary)
+
 # Compilation
 target_compile_options(FootyCLI PRIVATE
     -ggdb
@@ -34,4 +38,5 @@ target_compile_options(FootyCLI PRIVATE
     -Wconversion
     -Wsign-conversion
 )
+
 target_link_libraries(FootyCLI PRIVATE FootyLibrary)
