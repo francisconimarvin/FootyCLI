@@ -1,9 +1,11 @@
 #include <iostream>
-
+#include "league.hpp"
 using namespace std;
 
 int main()
 {
-    cout<<"Hello world!"<<endl;
-    return 0;
+    League league;
+    league.initialize();
+    league.show_league();
+
 }
