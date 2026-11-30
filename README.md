@@ -12,6 +12,7 @@ FootyCLI it's a simple to use football stats terminal application, that will sho
 - C++ 17 Standard
 - Compiler g++ (GCC) 16.2.1 20260810).
 - CMake 4.4.4
+- API from API-Football
 
 This is a free software under the GNU License, developed by FluxWare ®, 2026.  
 
