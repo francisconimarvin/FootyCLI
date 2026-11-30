@@ -1,2 +1,5 @@
 # Git files
 .git/
+
+# Build files
+build/
