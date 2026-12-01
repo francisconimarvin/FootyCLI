@@ -1,11 +1,9 @@
 #include <iostream>
-#include "league.hpp"
+#include "menu.hpp"
 using namespace std;
 
 int main()
 {
-    League league;
-    league.initialize();
-    league.show_league();
-
+    menu();
+    return 0;
 }

@@ -14,6 +14,7 @@ add_library(FootyLibrary)
 target_sources(FootyLibrary
   PRIVATE
     src/league.cpp
+    src/menu.cpp
 
   PUBLIC
     FILE_SET HEADERS
@@ -21,6 +22,7 @@ target_sources(FootyLibrary
       include
     FILES
       include/league.hpp
+      include/menu.hpp
 )
 
 # Test executable

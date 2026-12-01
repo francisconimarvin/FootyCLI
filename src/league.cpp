@@ -16,8 +16,8 @@ void League::initialize() {
 }
 
 void League::show_league() {
-    for (int id : insertion_order) {
-        cout << league.at(id) << endl;
+    for (size_t i = 0; i < insertion_order.size(); ++i) {
+        int id = insertion_order[i];
+        cout << (i + 1) << ". " << league.at(id) << endl;
     }
 }
-
