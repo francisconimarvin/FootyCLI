@@ -4,6 +4,7 @@
 #include <string>
 #include <unordered_map>
 #include <vector>
+#include <curl/curl.h>
 
 using namespace std;
 
@@ -17,4 +18,5 @@ private:
 public:
     void initialize();
     void show_league();
+    void standings(string league_id);
 };
